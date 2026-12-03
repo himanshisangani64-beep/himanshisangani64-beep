@@ -76,6 +76,26 @@ Currently focusing on:
 
 # 🚀 Featured Projects
 
+### 🏦 HDFC Bank
+
+**Power BI**
+
+An interactive Power BI dashboard analyzing banking operations, deposits vs targets, loan portfolios, EMI repayments, and branch performance to generate meaningful financial insights and support data-driven decision-making.
+
+🔗 **[View Project →](https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard)**
+
+---
+
+### 🛍️ Myntra Sales & Product
+
+**Power BI**
+
+An interactive Power BI dashboard analyzing sales, revenue, orders, product distribution, brand performance, and customer trends to generate meaningful business insights
+
+🔗 **[View Project →](https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI)**
+
+---
+
 ### 🤖 Global AI Jobs Analysis – 2026
 
 **Excel**
