@@ -46,6 +46,7 @@ I am building my technical foundation through practical projects, data analysis,
   <img src="https://skillicons.dev/icons?i=python,mysql" />
   <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Excel" />
   <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=sklearn" />
 </p>
 <br><br>
 
