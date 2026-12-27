@@ -102,13 +102,11 @@ I am building my technical foundation through practical projects, data analysis,
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshisangani64-beep&bg_color=0F172A&color=38BDF8&line=14B8A6&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Graph"/>
 </p>
 
-## 🔥 Contribution Streak
-
-<p align="center"><img src="https://streak-stats.demolab.com/?user=himanshisangani64-beep&hide_border=true&background=0F172A&ring=14B8A6&fire=38BDF8&currStreakLabel=14B8A6&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak"/></p>
 
 <div align="center">
 
 ### ✨ Learn. Build. Analyze. Improve. Repeat. ✨
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=7C3AED&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub!+%F0%9F%91%8B;Always+Learning+%7C+Always+Building+%F0%9F%9A%80" alt="Footer Animation"/>
 
 </div>
