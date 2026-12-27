@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner(1).gif" alt="Himanshi Sangani" width="100%"/>
+<img src="banner%20(1).gif" alt="Himanshi Sangani" width="100%"/>
 
 
 <br>
