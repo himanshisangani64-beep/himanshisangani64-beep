@@ -6,7 +6,7 @@
 <br>
 
 <a href="https://github.com/himanshisangani64-beep"><img src="https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/himanshi-sangani-b2977b338/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/himanshisangani"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
 
@@ -22,8 +22,8 @@ I am building my technical foundation through practical projects, data analysis,
 * 🗄️ SQL & Database Management
 * 📊 Excel & Data Visualization
 * 📈 Power BI
-* 🤖 Machine Learning & AI
-* 🧠 Deep Learning, NLP & Computer Vision
+* 🤖 Machine Learning
+* 🌱 Currently learning: **Deep Learning, NLP & Computer Vision**
 * 🚀 Aspiring **ML Engineer**
 
 ## 🛠️ Tech Stack
@@ -34,6 +34,7 @@ I am building my technical foundation through practical projects, data analysis,
 <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="SQL" title="SQL"/>
 <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI"/>
 <img src="https://skillicons.dev/icons?i=sklearn" height="48" alt="scikit-learn" title="scikit-learn"/>
+<img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" height="48" alt="Pandas" title="Pandas"/>
 <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" height="48" alt="NumPy" title="NumPy"/>
 <img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib" title="Matplotlib"/>
 <img src="https://img.shields.io/badge/Seaborn-0F766E?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
@@ -49,6 +50,7 @@ I am building my technical foundation through practical projects, data analysis,
 <h3 align="center">🏠 House Price Prediction</h3>
 <p align="center"><b>Random Forest Regressor | Streamlit</b></p>
 <p>A web application that predicts estimated house prices, built with Python, Scikit-learn and Streamlit.</p>
+<p align="center">📈 <b>Test R²: 93.79%</b></p>
 <p align="center">
 <a href="https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-"><img src="https://img.shields.io/badge/View_Project-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/></a>
 <a href="https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=for-the-badge" alt="Live Demo"/></a>
@@ -68,6 +70,7 @@ I am building my technical foundation through practical projects, data analysis,
 <h3 align="center">🛒 Supermart Profit Prediction</h3>
 <p align="center"><b>Python | Machine Learning</b></p>
 <p>A machine learning project that predicts supermart profit.</p>
+<p align="center">📈 <b>Test R²: 92.77%</b></p>
 <p align="center">
 <a href="https://github.com/himanshisangani64-beep/Supermart-Profit-Prediction-Machine-Learning-Project"><img src="https://img.shields.io/badge/View_Project-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View Project"/></a>
 <a href="https://supermart-profit-prediction-machine-learning-project-7xfe8mntv.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-0284C7?style=for-the-badge" alt="Live Demo"/></a>
