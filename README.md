@@ -2,7 +2,6 @@
 
 <img src="banner.gif" alt="Himanshi Sangani" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=14B8A6&center=true&vCenter=true&width=750&lines=Aspiring+ML+Engineer;Learning+AI%2FML+Through+Real+Projects;From+Data+Analysis+to+Machine+Learning" alt="Typing Animation"/>
 
 <br>
 
