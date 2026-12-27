@@ -35,31 +35,13 @@ I am passionate about Data Science, Machine Learning, and building practical pro
 
 ---
 
-# 🚀 Featured Projects
+## 🚀 Featured Projects
 
-## 🤖 Machine Learning Projects
-
-| 🏠 **House Price Prediction** | 🧹 **Automated Data Cleaning & EDA** |
-|:---|:---|
-| **Random Forest Regressor** · Python · Scikit-learn · Streamlit | **Python** · Pandas · Data Analysis |
-| Predicts estimated house prices based on different property features using a trained Random Forest model. | A Python tool for cleaning messy datasets, detecting data-quality issues, and performing exploratory data analysis. |
-| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-) [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_URL) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python) |
-
-## 📊 Data Analytics & Power BI Projects
-
-| 🌍 **Global AI Jobs Analysis** | 🏦 **HDFC Bank Dashboard** |
-|:---|:---|
-| **Python** · Excel · Power BI | **Power BI** · Data Visualization |
-| Explores global AI job trends, salary patterns, and job opportunities through data analysis. | An interactive banking dashboard for analyzing transactions and business performance. |
-| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard) |
-
-| 👗 **Myntra Analysis Dashboard** | 🎓 **University Course Management** |
-|:---|:---|
-| **Power BI** · E-Commerce · Data Analysis | **MySQL** · SQL · Database Management |
-| An e-commerce analytics project exploring Myntra data and business insights. | A database project for managing university courses and academic information using SQL. |
-| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/University_Course_Management_System_MYSQL) |
-
----
+| **01 · 🏠 House Price Prediction** | **02 · 🧹 Data Cleaning Tool** | **03 · 🌍 Global AI Jobs Analysis** |
+|:---:|:---:|:---:|
+| Predicts house prices using a trained Random Forest model. | Cleans messy datasets and helps perform exploratory data analysis. | Explores global AI job trends, salaries, and opportunities. |
+| `Python` `Scikit-learn` `Streamlit` | `Python` `Pandas` `EDA` | `Python` `Excel` `Power BI` |
+| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-) [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_URL) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python) [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_DEMO_URL) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis) [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_DEMO_URL) |
 ### 📊 Data Analytics & Power BI Projects
 
 \<table> \<tr> \<td width="50%" valign="top">
