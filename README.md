@@ -1,128 +1,172 @@
-<div align="center">
+# 👋 Hi, I'm Himanshi Sangani
 
-# 👋 HIMANSHI SANGANI
+### 👩‍💻 Aspiring Machine Learning Engineer | AI/ML & Data Science
 
-### BCA Graduate | AI/ML & Data Science | Aspiring ML Engineer
+BCA Graduate | Python | SQL | Power BI | Machine Learning
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+with+Python+%26+SQL+%F0%9F%90%8D;Learning+AI%2FML+Through+Real+Projects+%F0%9F%A4%96;From+Data+Analysis+to+Machine+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
-
-<br>
-
-<a href="https://github.com/himanshisangani64-beep">
-<img src="https://img.shields.io/badge/GitHub-himanshisangani-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/himanshi-sangani-b2977b338/">
-<img src="https://img.shields.io/badge/LinkedIn-Himanshi%20Sangani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
+I am passionate about Data Science, Machine Learning, and building practical projects that transform data into meaningful insights.
 
 ---
 
-## 👩‍💻 About Me
+## 🚀 About Me
 
-I am a **BCA Graduate** currently learning **AI/ML & Data Science** at **Red & White Skill Education**.
+- 🎓 BCA Graduate
+- 📚 Learning AI/ML & Data Science at Red & White Skill Education
+- 🐍 Python, Pandas, NumPy & Scikit-learn
+- 🗄️ SQL & MySQL
+- 📊 Power BI & Data Visualization
+- 🤖 Machine Learning & Predictive Modeling
 
-I am building my technical foundation through practical projects, data analysis, SQL databases, and machine learning concepts.
-
-* 🐍 Python & Data Analysis
-* 🗄️ SQL & Database Management
-* 📊 Excel & Data Visualization
-* 📈 Power BI
-* 🤖 Machine Learning & AI
-* 🧠 Deep Learning, NLP & Computer Vision
-* 🚀 Aspiring **ML Engineer**
-
-> **My approach:** Learn → Build → Analyze → Improve → Grow
+**My Approach:** Learn → Build → Analyze → Improve → Grow
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+| Category         | Technologies                  |
+| ---------------- | ----------------------------- |
+| Programming      | Python                        |
+| Data Analysis    | Pandas, NumPy, Excel          |
+| Machine Learning | Scikit-learn                  |
+| Database         | SQL, MySQL                    |
+| Visualization    | Power BI, Matplotlib, Seaborn |
+| Deployment       | Streamlit                     |
+| Tools            | Git, GitHub, Jupyter Notebook |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql" />
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Excel" />
-  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" />
-  <img src="https://skillicons.dev/icons?i=sklearn" />
-</p>
-<br><br>
+---
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-76B5C5?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+# 🚀 Featured Projects
 
-</div>
+### 🤖 Machine Learning Projects
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+\<h3>🏠 House Price Prediction\</h3>
+
+\<b>Random Forest Regressor | Python | Scikit-learn | Streamlit\</b>
+
+A Machine Learning web application that predicts estimated house prices based on different property features.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-)">
+\<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\<a href="YOUR_HOUSE_PRICE_LIVE_DEMO_URL">
+\<img src="[https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+\</a>
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>🧹 Automated Data Cleaning & EDA Tool\</h3>
+
+\<b>Python | Pandas | Data Analysis\</b>
+
+A Python-based tool for cleaning messy datasets, identifying data-quality issues, and performing exploratory data analysis.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python](https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python)">
+\<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\</td>
+\</tr>
+\</table>
+
+### 📊 Data Analytics & Power BI Projects
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+\<h3>🌍 Global AI Jobs Analysis\</h3>
+
+\<b>Python | Excel | Power BI | Data Analysis\</b>
+
+An analytical project exploring global AI job market trends, salary patterns, and job opportunities through data visualization.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis](https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis)"> \<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>🏦 HDFC Bank Analysis Dashboard\</h3>
+
+\<b>Power BI | Data Visualization | Business Analysis\</b>
+
+An interactive banking dashboard designed to analyze banking transactions and business performance.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard](https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard)"> \<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+\<h3>👗 Myntra Analysis Dashboard\</h3>
+
+\<b>Power BI | E-Commerce | Data Analysis\</b>
+
+An e-commerce analytics project exploring Myntra data and presenting business insights through interactive dashboards.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI](https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI)"> \<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>🎓 University Course Management System\</h3>
+
+\<b>MySQL | SQL | Database Management\</b>
+
+A database project focused on managing university courses and organizing academic information using SQL.
+
+\<br/>
+
+\<a href="[https://github.com/himanshisangani64-beep/University_Course_Management_System_MYSQL](https://github.com/himanshisangani64-beep/University_Course_Management_System_MYSQL)"> \<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\</td> \</tr> \</table>
 
 ---
 
 ## 📚 Learning Journey
 
-<div align="center">
-
 Python → SQL → Data Analysis → Excel → Power BI → Mathematics & Statistics → Machine Learning
 
-</div>
+**Currently Focusing On:**
 
-Currently focusing on:
-
-`Data Preprocessing` • `Feature Engineering` • `Machine Learning` • `Deep Learning` • `NLP` • `Computer Vision` • `DSA`
-
----
-### 🏠 House Price Prediction
-
-**Machine Learning | Random Forest Regressor | Streamlit**
-
-A Machine Learning-based web application that predicts estimated house prices using the Random Forest Regressor algorithm. Built with Python, Scikit-learn, and Streamlit.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-)**
-
-🔗 **[Live Demo](https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/)**
-
----
-### 🧹 Automated Data Cleaning & EDA Tool
-
-**Python | Data Cleaning & EDA**
-
-A Python-based data cleaning tool for handling messy data, detecting data-quality issues, and preparing clean datasets for analysis and machine learning.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/Data_Clean_Tool_Python)**
+Classification • Model Evaluation • ROC-AUC • Feature Engineering • Predictive Modeling
 
 ---
 
+## 📊 GitHub Statistics
 
-# 🔥 Contribution Streak
+\<p align="center"> \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=himanshisangani64-beep&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=himanshisangani64-beep\&show_icons=true\&theme=transparent\&hide_border=true)"/> \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=himanshisangani64-beep&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshisangani64-beep\&layout=compact\&theme=transparent\&hide_border=true)"/> \</p>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=himanshisangani64-beep&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-
-</div>
+\<p align="center"> \<img width="65%" src="[https://streak-stats.demolab.com?user=himanshisangani64-beep&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=himanshisangani64-beep\&theme=transparent\&hide_border=true)"/> \</p>
 
 ---
 
-## 🎯 Career Direction
+## 🎯 Career Goal
 
-<div align="center">
+📊 Data → 🤖 Intelligence → 🚀 Impact
 
-### 📊 Data → 🤖 Intelligence → 🚀 Impact
-
-**Building a strong foundation in Data Analysis and AI/ML
-with the goal of growing into an ML Engineer.**
-
-</div>
+Building a strong foundation in Data Analysis and AI/ML with the goal of becoming a Machine Learning Engineer.
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-### ✨ Learn. Build. Analyze. Improve. Repeat. ✨
+\<p align="left">
+\<a href="[https://linkedin.com/in/himanshisangani](https://linkedin.com/in/himanshisangani)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\<a href="mailto\:himanshisangani64\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\<a href="[https://github.com/himanshisangani64-beep](https://github.com/himanshisangani64-beep)">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+\</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=7C3AED&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub!+%F0%9F%91%8B;Always+Learning+%7C+Always+Building+%F0%9F%9A%80" alt="Footer Animation"/>
-
-</div>
+**✨ Learn. Build. Analyze. Improve. Repeat. ✨**
