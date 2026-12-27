@@ -98,9 +98,6 @@ I am building my technical foundation through practical projects, data analysis,
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshisangani64-beep&theme=github_dark" width="49%" alt="Top Languages"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshisangani64-beep&bg_color=0F172A&color=38BDF8&line=14B8A6&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Graph"/>
-</p>
 
 
 <div align="center">
