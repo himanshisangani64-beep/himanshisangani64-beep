@@ -37,44 +37,29 @@ I am passionate about Data Science, Machine Learning, and building practical pro
 
 # 🚀 Featured Projects
 
-### 🤖 Machine Learning Projects
+## 🤖 Machine Learning Projects
 
-\<table> \<tr> \<td width="50%" valign="top">
+| 🏠 **House Price Prediction** | 🧹 **Automated Data Cleaning & EDA** |
+|:---|:---|
+| **Random Forest Regressor** · Python · Scikit-learn · Streamlit | **Python** · Pandas · Data Analysis |
+| Predicts estimated house prices based on different property features using a trained Random Forest model. | A Python tool for cleaning messy datasets, detecting data-quality issues, and performing exploratory data analysis. |
+| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-) [![Live Demo](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_URL) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python) |
 
-\<h3>🏠 House Price Prediction\</h3>
+## 📊 Data Analytics & Power BI Projects
 
-\<b>Random Forest Regressor | Python | Scikit-learn | Streamlit\</b>
+| 🌍 **Global AI Jobs Analysis** | 🏦 **HDFC Bank Dashboard** |
+|:---|:---|
+| **Python** · Excel · Power BI | **Power BI** · Data Visualization |
+| Explores global AI job trends, salary patterns, and job opportunities through data analysis. | An interactive banking dashboard for analyzing transactions and business performance. |
+| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard) |
 
-A Machine Learning web application that predicts estimated house prices based on different property features.
+| 👗 **Myntra Analysis Dashboard** | 🎓 **University Course Management** |
+|:---|:---|
+| **Power BI** · E-Commerce · Data Analysis | **MySQL** · SQL · Database Management |
+| An e-commerce analytics project exploring Myntra data and business insights. | A database project for managing university courses and academic information using SQL. |
+| [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI) | [![View Project](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/himanshisangani64-beep/University_Course_Management_System_MYSQL) |
 
-\<br/>
-
-\<a href="[https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-)">
-\<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="YOUR_HOUSE_PRICE_LIVE_DEMO_URL">
-\<img src="[https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Live_Demo-16A34A?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
-\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-\<h3>🧹 Automated Data Cleaning & EDA Tool\</h3>
-
-\<b>Python | Pandas | Data Analysis\</b>
-
-A Python-based tool for cleaning messy datasets, identifying data-quality issues, and performing exploratory data analysis.
-
-\<br/>
-
-\<a href="[https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python](https://github.com/himanshisangani64-beep/Data_Cleaning_Tool_Python)">
-\<img src="[https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-
-\</td>
-\</tr>
-\</table>
-
+---
 ### 📊 Data Analytics & Power BI Projects
 
 \<table> \<tr> \<td width="50%" valign="top">
