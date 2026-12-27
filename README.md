@@ -74,59 +74,17 @@ Currently focusing on:
 `Data Preprocessing` • `Feature Engineering` • `Machine Learning` • `Deep Learning` • `NLP` • `Computer Vision` • `DSA`
 
 ---
+### 🏠 House Price Prediction
 
-# 🚀 Featured Projects
+**Machine Learning | Random Forest Regressor | Streamlit**
 
-### 🏦 HDFC Bank
+A Machine Learning-based web application that predicts estimated house prices using the Random Forest Regressor algorithm. Built with Python, Scikit-learn, and Streamlit.
 
-**Power BI**
+🔗 **[View Project →](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-)**
 
-An interactive Power BI dashboard analyzing banking operations, deposits vs targets, loan portfolios, EMI repayments, and branch performance to generate meaningful financial insights and support data-driven decision-making.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/HDFC_Bank_Analysis_Dashboard)**
-
----
-
-### 🛍️ Myntra Sales & Product
-
-**Power BI**
-
-An interactive Power BI dashboard analyzing sales, revenue, orders, product distribution, brand performance, and customer trends to generate meaningful business insights
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/Myntra_Analysis_PBI)**
+🔗 **[Live Demo](https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/)**
 
 ---
-
-### 🤖 Global AI Jobs Analysis – 2026
-
-**Excel**
-
-An Excel-based project focused on global AI job market trends, salary analysis, AI specializations, industry demand, experience levels, job satisfaction, automation risk, and interactive dashboard reporting.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/Global-AI-Jobs-Analysis)**
-
----
-
-### 📊 Student Performance & Attendance Tracker
-
-**MySQL • SQL • Database Management**
-
-A relational database project for managing student performance, attendance, courses, grades, faculty, departments and enrollments.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/Student_Performance_and_Attendance_Tracker_MYSQL)**
-
----
-
-### 🎓 University Course Management System
-
-**MySQL • SQL • Database Management**
-
-A database project designed to manage departments, courses, instructors, students and course enrollments.
-
-🔗 **[View Project →](https://github.com/himanshisangani64-beep/University_Course_Management_System_MYSQL)**
-
----
-
 ### 🧹 Automated Data Cleaning & EDA Tool
 
 **Python | Data Cleaning & EDA**
