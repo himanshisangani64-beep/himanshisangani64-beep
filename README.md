@@ -6,7 +6,7 @@
 <br>
 
 <a href="https://github.com/himanshisangani64-beep"><img src="https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/himanshisangani"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/himanshi-sangani-b2977b338/"><img src="https://img.shields.io/badge/LinkedIn-0284C7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
 </div>
 
@@ -89,6 +89,17 @@ I am building my technical foundation through practical projects, data analysis,
 
 <p align="center">
 <a href="https://github.com/himanshisangani64-beep?tab=repositories"><img src="https://img.shields.io/badge/View_All_Projects-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects"/></a>
+</p>
+
+## 📊 GitHub Status
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=himanshisangani64-beep&theme=github_dark" width="49%" alt="GitHub Stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshisangani64-beep&theme=github_dark" width="49%" alt="Top Languages"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshisangani64-beep&bg_color=0F172A&color=38BDF8&line=14B8A6&point=FFFFFF&hide_border=true" width="100%" alt="Contribution Graph"/>
 </p>
 
 ## 🔥 Contribution Streak
