@@ -1,89 +1,128 @@
-<p align="center"><img src="banner.gif" alt="Himanshi Sangani" width="100%"></p>
+<div align="center">
 
-<table>
-<tr>
-<td width="55%" valign="top">
-<h2>👩‍💻 About Me</h2>
-<p>I’m a BCA graduate (Saurashtra University, 2026) from Rajkot, Gujarat, aiming to be a Machine Learning Engineer.</p>
-<p>📚 Studying AI/ML &amp; Data Science at Red &amp; White Skill Education<br>
-🔍 I work with Python, SQL, Excel and Power BI<br>
-🌱 Currently learning regression and probability</p>
-</td>
-<td width="45%" align="center"><img src="coder.gif" alt="Illustrative model training chart" width="100%"></td>
-</tr>
-</table>
+# 👋 HIMANSHI SANGANI
+
+### BCA Graduate | AI/ML & Data Science | Aspiring ML Engineer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+with+Python+%26+SQL+%F0%9F%90%8D;Learning+AI%2FML+Through+Real+Projects+%F0%9F%A4%96;From+Data+Analysis+to+Machine+Learning+%F0%9F%9A%80" alt="Typing Animation"/>
+
+<br>
+
+<a href="https://github.com/himanshisangani64-beep">
+<img src="https://img.shields.io/badge/GitHub-himanshisangani-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/himanshi-sangani-b2977b338/">
+<img src="https://img.shields.io/badge/LinkedIn-Himanshi%20Sangani-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## 👩‍💻 About Me
+
+I am a **BCA Graduate** currently learning **AI/ML & Data Science** at **Red & White Skill Education**.
+
+I am building my technical foundation through practical projects, data analysis, SQL databases, and machine learning concepts.
+
+* 🐍 Python & Data Analysis
+* 🗄️ SQL & Database Management
+* 📊 Excel & Data Visualization
+* 📈 Power BI
+* 🤖 Machine Learning & AI
+* 🧠 Deep Learning, NLP & Computer Vision
+* 🚀 Aspiring **ML Engineer**
+
+> **My approach:** Learn → Build → Analyze → Improve → Grow
+
+---
 
 ## 🛠️ Tech Stack
 
-<h3>💻 Programming</h3>
-<table><tr>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" width="42" height="42" alt="Python"><br>Python</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" width="42" height="42" alt="SQL"><br>SQL</td>
-</tr></table>
-<h3>📈 Data Analysis</h3>
-<table><tr>
-<td align="center" width="90"><h2>📗</h2>Excel</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" width="42" height="42" alt="SQL"><br>SQL</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas"><br>Pandas</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy"><br>NumPy</td>
-</tr></table>
-<h3>🤖 Machine Learning</h3>
-<table><tr>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" alt="scikit-learn"><br>scikit-learn</td>
-<td align="center" width="90"><h2>🔬</h2>SciPy</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/pytorch/pytorch-original.svg" width="42" height="42" alt="PyTorch"><br>PyTorch</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/tensorflow/tensorflow-original.svg" width="42" height="42" alt="TensorFlow"><br>TensorFlow</td>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/opencv/opencv-original.svg" width="42" height="42" alt="OpenCV"><br>OpenCV</td>
-</tr></table>
-<h3>🎨 Visualization</h3>
-<table><tr>
-<td align="center" width="90"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib"><br>Matplotlib</td>
-<td align="center" width="90"><h2>🌊</h2>Seaborn</td>
-<td align="center" width="90"><h2>📊</h2>Power BI</td>
-</tr></table>
+<div align="center">
 
-## 🚀 Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql" />
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Excel" />
+  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=sklearn" />
+</p>
+<br><br>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h1 align="center">🏠</h1>
-<h3 align="center">House Price Prediction</h3>
-<p>Web app that estimates house prices with a Random Forest Regressor, built with Scikit-learn and Streamlit.</p>
-<p align="center"><a href="https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-"><img src="https://img.shields.io/badge/View_Project-1F6FEB?style=for-the-badge&logo=github" alt="View Project"></a> <a href="https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-0E9F9A?style=for-the-badge" alt="Live Demo"></a></p>
-</td>
-<td width="50%" valign="top">
-<h1 align="center">🛒</h1>
-<h3 align="center">Supermart Profit Prediction</h3>
-<p>Machine learning project that predicts supermart profit.</p>
-<p align="center"><a href="https://github.com/himanshisangani64-beep/Supermart-Profit-Prediction-Machine-Learning-Project"><img src="https://img.shields.io/badge/View_Project-1F6FEB?style=for-the-badge&logo=github" alt="View Project"></a> <a href="https://supermart-profit-prediction-machine-learning-project-7xfe8mntv.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-0E9F9A?style=for-the-badge" alt="Live Demo"></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h1 align="center">❤️</h1>
-<h3 align="center">Heart Attack Prediction</h3>
-<p>Django web app that takes medical inputs and predicts heart disease probability.</p>
-<p align="center"><a href="https://github.com/himanshisangani64-beep/Heart-Attack-Prediction-Django-ML"><img src="https://img.shields.io/badge/View_Project-1F6FEB?style=for-the-badge&logo=github" alt="View Project"></a></p>
-</td>
-<td width="50%" valign="top">
-<h1 align="center">📊</h1>
-<h3 align="center">Customer Churn Risk Analysis</h3>
-<p>Churn risk analysis of subscription services using SQL, Excel and Power BI.</p>
-<p align="center"><a href="https://github.com/himanshisangani64-beep/Customer-Churn-Risk-Analysis"><img src="https://img.shields.io/badge/View_Project-1F6FEB?style=for-the-badge&logo=github" alt="View Project"></a></p>
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-76B5C5?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-<p align="center"><a href="https://github.com/himanshisangani64-beep?tab=repositories"><img src="https://img.shields.io/badge/View_All_Projects-334E8A?style=for-the-badge&logo=github" alt="View All Projects"></a></p>
+</div>
 
-<!-- NEW PROJECT: copy one whole <td>...</td> block, paste it inside a new <tr>...</tr> above </table>, then change the title, description and links. Two blocks make one row. -->
+---
 
-## 📊 GitHub Status
+## 📚 Learning Journey
 
-<table>
-<tr>
-<td width="40%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=himanshisangani64-beep&theme=github_dark" alt="Languages" width="100%"></td>
-<td width="60%" align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshisangani64-beep&theme=react-dark&bg_color=060e1e&color=46d2ff&line=1f6feb&point=ffffff" alt="Contribution graph" width="100%"></td>
-</tr>
-</table>
+<div align="center">
+
+Python → SQL → Data Analysis → Excel → Power BI → Mathematics & Statistics → Machine Learning
+
+</div>
+
+Currently focusing on:
+
+`Data Preprocessing` • `Feature Engineering` • `Machine Learning` • `Deep Learning` • `NLP` • `Computer Vision` • `DSA`
+
+---
+### 🏠 House Price Prediction
+
+**Machine Learning | Random Forest Regressor | Streamlit**
+
+A Machine Learning-based web application that predicts estimated house prices using the Random Forest Regressor algorithm. Built with Python, Scikit-learn, and Streamlit.
+
+🔗 **[View Project →](https://github.com/himanshisangani64-beep/House_Price_Prediction_Machine_Learning-)**
+
+🔗 **[Live Demo](https://8gtdnh9nn7s7h9gxsfx6xv.streamlit.app/)**
+
+---
+### 🧹 Automated Data Cleaning & EDA Tool
+
+**Python | Data Cleaning & EDA**
+
+A Python-based data cleaning tool for handling messy data, detecting data-quality issues, and preparing clean datasets for analysis and machine learning.
+
+🔗 **[View Project →](https://github.com/himanshisangani64-beep/Data_Clean_Tool_Python)**
+
+---
+
+
+# 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=himanshisangani64-beep&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🎯 Career Direction
+
+<div align="center">
+
+### 📊 Data → 🤖 Intelligence → 🚀 Impact
+
+**Building a strong foundation in Data Analysis and AI/ML
+with the goal of growing into an ML Engineer.**
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Learn. Build. Analyze. Improve. Repeat. ✨
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=1500&color=7C3AED&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+GitHub!+%F0%9F%91%8B;Always+Learning+%7C+Always+Building+%F0%9F%9A%80" alt="Footer Animation"/>
+
+</div>
